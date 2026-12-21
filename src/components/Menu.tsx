@@ -96,6 +96,8 @@ export default function Menu({isOpen, setIsOpen}: MenuProps) {
                     key={item.name}
                     href={item.id ? `/about#${item.id}` : item.href} // IDがある場合はハッシュ付きURLにする
                     className={className}
+target={item.isExternal ? "_blank" : undefined}
+rel={item.isExternal ? "noopener noreferrer" : undefined}
                     onClick={(e) => {
                       const isAboutPage = window.location.pathname === "/about"
 
