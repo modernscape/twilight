@@ -99,6 +99,8 @@ export default function Menu({isOpen, setIsOpen}: MenuProps) {
 target={item.isExternal ? "_blank" : undefined}
 rel={item.isExternal ? "noopener noreferrer" : undefined}
                     onClick={(e) => {
+
+          if (!item.isExternal) {
                       const isAboutPage = window.location.pathname === "/about"
 
                       // 1. もし今 /about ページにいるなら、スムーズスクロールさせる
@@ -106,6 +108,7 @@ rel={item.isExternal ? "noopener noreferrer" : undefined}
                         e.preventDefault() // 通常の遷移を止める
                         handleJump(item.id)
                       }
+}
 
                       // 2. メニューを閉じる（共通）
                       setIsOpen(false)
