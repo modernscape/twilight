@@ -22,7 +22,7 @@ export default function Footer() {
       {/* 左下リンク */}
       <div className="flex gap-4 md:gap-8 text-[10px] font-black tracking-widest uppercase">
         <Link href="/about" className="hover:line-through" onClick={() => handleJump("about")}>
-          Shop
+          Store
         </Link>
         <Link
   href="https://twilight2026.official.ec"
@@ -30,7 +30,7 @@ export default function Footer() {
   rel="noopener noreferrer"
   className="hover:line-through"
 >
-  Location
+  Online
         </Link>
         <Link href="/about#company" className="hover:line-through" onClick={() => handleJump("company")}>
           Company
