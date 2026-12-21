@@ -24,8 +24,14 @@ export default function Footer() {
         <Link href="/about" className="hover:line-through" onClick={() => handleJump("about")}>
           Shop
         </Link>
-        <Link href="/about#selection" className="hover:line-through" onClick={() => handleJump("selection")}>
-          Location
+        <Link
+  href="https://twilight2026.official.ec"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="hover:line-through"
+>
+  Location
+</Link>
         </Link>
         <Link href="/about#company" className="hover:line-through" onClick={() => handleJump("company")}>
           Company
