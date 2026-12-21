@@ -31,7 +31,6 @@ export default function Footer() {
   className="hover:line-through"
 >
   Location
-</Link>
         </Link>
         <Link href="/about#company" className="hover:line-through" onClick={() => handleJump("company")}>
           Company
