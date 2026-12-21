@@ -38,8 +38,8 @@ export default function Menu({isOpen, setIsOpen}: MenuProps) {
   const menuItems = [
     // {name: "Top", href: "/", isExternal: false},
     // {name: "Online Store", href: "#", isExternal: true},
-    {name: "Shop", href: "/about", isExternal: false, id: "about"},
-    {name: "Location", href: "https://twilight2026.official.ec", isExternal: true},
+    {name: "Store", href: "/about", isExternal: false, id: "about"},
+    {name: "Online", href: "https://twilight2026.official.ec", isExternal: true},
     {name: "Company", href: "/about", isExternal: false, id: "company"},
   ]
   return (
